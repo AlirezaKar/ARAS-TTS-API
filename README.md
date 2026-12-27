@@ -10,6 +10,8 @@ Default listen port: **5004**.
 
 [Watch the walkthrough (MP4)](docs/preview/walkthrough.mp4?raw=true) to see the FastAPI docs, a health check, and a Persian pronunciation preview. Speech synthesis uses a configured provider credential.
 
+https://github.com/user-attachments/assets/de981192-ad8e-417d-bb39-80772c2da7b7
+
 | API overview | Health response | Persian pronunciation preview |
 | --- | --- | --- |
 | ![Swagger UI listing the API endpoints](docs/preview/api-overview.png) | ![Successful API health response](docs/preview/health-response.png) | ![Persian pronunciation preview response](docs/preview/persian-preview.png) |
